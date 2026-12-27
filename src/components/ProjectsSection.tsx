@@ -25,9 +25,9 @@ interface Project {
 const projects: Project[] = [
   {
     id: "connect-studio",
-    title: "Connect Studio — AI Course-Authoring Platform",
+    title: "AI Course-Authoring Platform",
     category: "Generative AI",
-    badge: "Production • Pragmatiq Systems",
+    badge: "Production • Generative AI",
     badgeColor: "#FF6B4A",
     summary:
       "End-to-end AI course-authoring platform for colleges covering MinerU OCR ingestion, Gemini agents, RAG, SQL job queues, and LLM-as-judge evals.",
@@ -47,9 +47,9 @@ const projects: Project[] = [
   },
   {
     id: "times-rtt",
-    title: "TIME'S Institution — AI RTT Platform",
+    title: "AI Platform",
     category: "Full-Stack",
-    badge: "Client Project • Pragmatiq Systems",
+    badge: "Production • Full-Stack",
     badgeColor: "#3B82F6",
     summary:
       "AI-powered Real-Time Translation, Tagging, and Replication (RTT) platform built for a live educational client during internship.",
