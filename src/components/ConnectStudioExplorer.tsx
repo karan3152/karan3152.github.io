@@ -82,7 +82,7 @@ export default function ConnectStudioExplorer() {
             Flagship Project
           </span>
           <h3 className="text-2xl sm:text-3xl font-bold">
-            Connect Studio — AI Course-Authoring Platform
+            AI Course-Authoring Platform
           </h3>
         </div>
         <span className="font-hand text-lg text-[#1E1E24]/80">

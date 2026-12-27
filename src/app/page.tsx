@@ -81,7 +81,7 @@ export default function PortfolioPage() {
               Journey
             </a>
             <a href="#connect-studio" className="hover:text-[#FF6B4A] transition-colors">
-              Connect Studio
+              Flagship AI
             </a>
             <a href="#projects" className="hover:text-[#FF6B4A] transition-colors">
               Projects
@@ -135,7 +135,7 @@ export default function PortfolioPage() {
                 href="#connect-studio"
                 className="sketch-btn bg-[#FF6B4A] text-white px-5 py-3 font-bold flex items-center gap-2"
               >
-                Explore Connect Studio
+                Explore AI Platform
                 <ArrowDown className="w-4 h-4" />
               </a>
               <a
@@ -177,7 +177,7 @@ export default function PortfolioPage() {
           <div className="flex items-center gap-3">
             <h2 className="text-3xl sm:text-4xl font-bold">The 3-Month Leap</h2>
             <span className="font-hand text-xl text-[#FF6B4A] font-bold">
-              @ Pragmatiq Systems Group
+              (Intern → Associate Engineer)
             </span>
           </div>
 
@@ -188,10 +188,9 @@ export default function PortfolioPage() {
               </span>
               <h3 className="text-2xl font-bold mt-3">Software Engineering Intern</h3>
               <p className="text-sm sm:text-base mt-2 leading-relaxed">
-                Built Python AI modules and Next.js screens for{" "}
-                <strong>TIME&apos;S Institution</strong> (AI translation, tagging &amp; replication
-                platform) and applied prompt engineering &amp; early agentic workflows in a live
-                client setting.
+                Built Python AI modules and Next.js screens for an{" "}
+                <strong>AI translation, tagging &amp; replication platform</strong> and applied
+                prompt engineering &amp; early agentic workflows in a live production setting.
               </p>
             </div>
 
@@ -201,9 +200,9 @@ export default function PortfolioPage() {
               </span>
               <h3 className="text-2xl font-bold mt-3">Associate Engineer</h3>
               <p className="text-sm sm:text-base mt-2 leading-relaxed">
-                Promoted in three months. Built most of <strong>Connect Studio</strong> — an
-                end-to-end AI course-authoring platform for colleges covering OCR, Gemini agents,
-                RAG, job queues, and LLM-as-judge evals.
+                Promoted in three months. Built most of an end-to-end{" "}
+                <strong>AI Course-Authoring Platform</strong> covering OCR, Gemini agents, RAG, job
+                queues, and LLM-as-judge evals.
               </p>
             </div>
           </div>
